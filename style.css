@@ -1,0 +1,781 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(to bottom, hsl(0 0% 10%), hsl(0 0% 18%));
+    color: white;
+    line-height: 1.6;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Typography */
+.text-center { text-align: center; }
+.font-black { font-weight: 900; }
+.font-bold { font-weight: 700; }
+.font-semibold { font-weight: 600; }
+.font-medium { font-weight: 500; }
+
+.text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
+.text-4xl { font-size: 2.25rem; line-height: 2.5rem; }
+.text-5xl { font-size: 3rem; line-height: 1; }
+.text-6xl { font-size: 3.75rem; line-height: 1; }
+.text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+.text-lg { font-size: 1.125rem; line-height: 1.75rem; }
+.text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+
+/* Colors */
+.text-red { color: hsl(0 74% 42%); }
+.text-yellow { color: hsl(45 93% 58%); }
+.text-green { color: hsl(142 72% 29%); }
+.text-blue { color: rgb(59, 130, 246); }
+.text-pink { color: rgb(236, 72, 153); }
+.text-gray-300 { color: rgb(209, 213, 219); }
+.text-gray-400 { color: rgb(156, 163, 175); }
+.text-green-light { color: rgb(74, 222, 128); }
+.text-blue-light { color: rgb(96, 165, 250); }
+.text-pink-light { color: rgb(244, 114, 182); }
+
+/* Spacing */
+.mb-2 { margin-bottom: 0.5rem; }
+.mb-4 { margin-bottom: 1rem; }
+.mb-6 { margin-bottom: 1.5rem; }
+.mb-8 { margin-bottom: 2rem; }
+.mb-12 { margin-bottom: 3rem; }
+.mt-8 { margin-top: 2rem; }
+.mt-12 { margin-top: 3rem; }
+
+/* Cards */
+.card {
+    background: rgba(46, 46, 46, 0.5);
+    border: 1px solid rgba(107, 114, 128, 0.3);
+    border-radius: 1rem;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.card-danger {
+    background: rgba(153, 27, 27, 0.2);
+    border: 1px solid rgba(239, 68, 68, 0.5);
+}
+
+.card-success {
+    background: rgba(5, 46, 22, 0.2);
+    border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+/* Badges */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.badge-alert {
+    background: rgba(239, 68, 68, 0.2);
+    color: rgb(248, 113, 113);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.badge-success {
+    background: rgb(34, 197, 94);
+    color: black;
+}
+
+.badge-premium {
+    background: linear-gradient(45deg, hsl(45 93% 58%), hsl(25 95% 53%));
+    color: black;
+}
+
+.badge-super-discount {
+    background: linear-gradient(45deg, hsl(0 74% 42%), hsl(25 95% 53%));
+    color: white;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 0.75rem;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1.1rem;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.btn-red {
+    background: hsl(0 74% 42%);
+    color: white;
+}
+
+.btn-red:hover {
+    background: hsl(0 74% 35%);
+}
+
+.btn-green {
+    background: hsl(142 72% 29%);
+    color: white;
+}
+
+.btn-green:hover {
+    background: hsl(142 72% 25%);
+}
+
+.btn-premium {
+    background: linear-gradient(45deg, hsl(45 93% 58%), hsl(25 95% 53%));
+    color: black;
+}
+
+.btn-premium:hover {
+    background: linear-gradient(45deg, hsl(45 93% 50%), hsl(25 95% 45%));
+}
+
+.btn-full {
+    width: 100%;
+}
+
+/* Hero Section */
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 4rem 0;
+}
+
+.hero-content {
+    max-width: 64rem;
+    margin: 0 auto;
+}
+
+.main-headline {
+    font-size: clamp(2.5rem, 8vw, 3.75rem);
+    line-height: 1.1;
+}
+
+.subheadline {
+    font-size: 1.25rem;
+    max-width: 32rem;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.8;
+}
+
+.alert-icon {
+    margin-right: 0.5rem;
+}
+
+.video-card {
+    max-width: 48rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.video-container {
+    aspect-ratio: 16/9;
+    background: rgba(55, 65, 81, 1);
+    border-radius: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.video-placeholder {
+    position: relative;
+    z-index: 10;
+}
+
+.play-button {
+    width: 4rem;
+    height: 4rem;
+    background: rgba(239, 68, 68, 0.8);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: white;
+    font-size: 1.5rem;
+}
+
+.main-cta {
+    display: inline-block;
+}
+
+.trust-indicators {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    font-size: 0.875rem;
+}
+
+.trust-item {
+    display: flex;
+    align-items: center;
+}
+
+.trust-icon {
+    margin-right: 0.5rem;
+}
+
+/* Section */
+.section {
+    padding: 4rem 0;
+}
+
+.content-wrapper {
+    max-width: 64rem;
+    margin: 0 auto;
+}
+
+/* Problem Section */
+.problem-section {
+    background: linear-gradient(to bottom, hsl(0 0% 18%), hsl(0 0% 10%));
+}
+
+.problem-title {
+    font-size: 2.25rem;
+}
+
+.problem-description {
+    font-size: 1.25rem;
+    line-height: 1.8;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.stat-number {
+    font-size: 2.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.illustrations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.illustration-placeholder {
+    width: 100%;
+    height: 12rem;
+    background: rgba(55, 65, 81, 1);
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(156, 163, 175);
+}
+
+/* Solution Section */
+.solution-section {
+    background: linear-gradient(to bottom, hsl(0 0% 10%), hsl(0 0% 18%));
+}
+
+.solution-title {
+    font-size: clamp(2rem, 6vw, 3rem);
+}
+
+.solution-description {
+    font-size: 1.25rem;
+    line-height: 1.8;
+}
+
+.benefits-title {
+    font-size: 1.875rem;
+}
+
+.feature-list {
+    list-style: none;
+    padding: 0;
+}
+
+.feature-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 0.5rem;
+}
+
+.feature-icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    background: rgb(34, 197, 94);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1rem;
+    flex-shrink: 0;
+    color: black;
+    font-weight: bold;
+}
+
+.solution-quote {
+    font-size: 1.25rem;
+    font-style: italic;
+}
+
+/* Testimonials Section */
+.testimonials-section {
+    background: linear-gradient(to bottom, hsl(0 0% 18%), hsl(0 0% 10%));
+}
+
+.testimonials-wrapper {
+    max-width: 72rem;
+    margin: 0 auto;
+}
+
+.testimonials-title {
+    font-size: 2.25rem;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.testimonial {
+    background: rgba(46, 46, 46, 0.5);
+    border: 1px solid rgba(107, 114, 128, 0.6);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.testimonial:hover {
+    border-color: rgba(34, 197, 94, 0.5);
+}
+
+.testimonial-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.testimonial-avatar {
+    width: 3rem;
+    height: 3rem;
+    background: rgba(156, 163, 175, 0.5);
+    border-radius: 50%;
+    margin-right: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.stars {
+    color: rgb(251, 191, 36);
+    margin-bottom: 0.75rem;
+}
+
+.testimonial-text {
+    font-style: italic;
+}
+
+/* Pricing Section */
+.pricing-section {
+    background: linear-gradient(to bottom, hsl(0 0% 10%), hsl(0 0% 18%));
+}
+
+.pricing-wrapper {
+    max-width: 80rem;
+    margin: 0 auto;
+}
+
+.pricing-title {
+    font-size: 2.25rem;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 2rem;
+}
+
+.pricing-card {
+    background: rgba(46, 46, 46, 0.3);
+    border: 1px solid rgba(107, 114, 128, 0.6);
+    border-radius: 1rem;
+    padding: 2rem;
+    position: relative;
+}
+
+.premium-plan {
+    background: linear-gradient(135deg, rgba(251, 191, 36, 0.1), rgba(249, 115, 22, 0.1));
+    border: 2px solid rgb(251, 191, 36);
+    transform: scale(1.02);
+}
+
+.pricing-badge {
+    position: absolute;
+    top: -1rem;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.plan-title {
+    font-size: 1.5rem;
+}
+
+.pricing-info {
+    margin-bottom: 1rem;
+}
+
+.old-price {
+    text-decoration: line-through;
+    font-size: 1.125rem;
+}
+
+.current-price {
+    font-size: 2.25rem;
+    margin: 0.5rem 0;
+}
+
+.premium-price {
+    font-size: 3rem;
+}
+
+.premium-header {
+    margin-top: 1rem;
+}
+
+.premium-subtitle {
+    margin-top: 0.5rem;
+}
+
+.bonus-list {
+    margin-bottom: 2rem;
+}
+
+.bonus-item {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.bonus-title {
+    margin-bottom: 0.5rem;
+}
+
+.bonus-description {
+    font-size: 0.875rem;
+}
+
+.premium-testimonial {
+    margin-bottom: 1rem;
+}
+
+.payment-security {
+    margin-top: 3rem;
+}
+
+.security-indicators {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.security-item {
+    display: flex;
+    align-items: center;
+}
+
+.security-icon {
+    margin-right: 0.5rem;
+}
+
+/* Guarantee Section */
+.guarantee-section {
+    background: linear-gradient(to bottom, hsl(0 0% 18%), rgba(5, 46, 22, 0.2));
+}
+
+.guarantee-wrapper {
+    max-width: 48rem;
+    margin: 0 auto;
+}
+
+.guarantee-icon {
+    font-size: 4rem;
+    margin-bottom: 1.5rem;
+}
+
+.guarantee-title {
+    font-size: 2.25rem;
+}
+
+.guarantee-description {
+    font-size: 1.25rem;
+    line-height: 1.8;
+}
+
+.guarantee-details {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+}
+
+/* FAQ Section */
+.faq-section {
+    background: linear-gradient(to bottom, rgba(5, 46, 22, 0.2), hsl(0 0% 10%));
+}
+
+.faq-wrapper {
+    max-width: 64rem;
+    margin: 0 auto;
+}
+
+.faq-title {
+    font-size: 2.25rem;
+}
+
+.faq-container {
+    margin-bottom: 3rem;
+}
+
+.accordion {
+    background: rgba(46, 46, 46, 0.3);
+    border: 1px solid rgba(107, 114, 128, 0.6);
+    border-radius: 0.75rem;
+    margin-bottom: 1rem;
+    overflow: hidden;
+}
+
+.accordion-header {
+    padding: 1rem 1.5rem;
+    cursor: pointer;
+    background: rgba(46, 46, 46, 0.5);
+    border: none;
+    color: white;
+    font-weight: 600;
+    text-align: left;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1rem;
+}
+
+.accordion-header:hover {
+    background: rgba(46, 46, 46, 0.7);
+}
+
+.accordion-content {
+    padding: 0 1.5rem;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+
+.accordion-content.active {
+    max-height: 200px;
+    padding: 1rem 1.5rem;
+}
+
+.accordion-arrow {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Footer */
+.footer {
+    background: hsl(0 0% 10%);
+    border-top: 1px solid rgba(107, 114, 128, 0.8);
+    padding: 3rem 0;
+}
+
+.footer-content {
+    max-width: 64rem;
+    margin: 0 auto;
+}
+
+.footer-title {
+    font-size: 1.5rem;
+}
+
+.contact-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.contact-card {
+    background: rgba(46, 46, 46, 0.3);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.contact-icon {
+    width: 2rem;
+    height: 2rem;
+    margin: 0 auto 0.75rem;
+    font-size: 2rem;
+}
+
+.contact-link {
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-link:hover {
+    opacity: 0.8;
+}
+
+.legal-section {
+    border-top: 1px solid rgba(107, 114, 128, 0.7);
+    padding-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.legal-links {
+    display: flex;
+    gap: 1.5rem;
+    font-size: 0.875rem;
+}
+
+.legal-link {
+    color: rgb(156, 163, 175);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.legal-link:hover {
+    color: white;
+}
+
+.copyright {
+    font-size: 0.875rem;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .stats-grid,
+    .illustrations-grid,
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .premium-plan {
+        transform: none;
+    }
+    
+    .btn {
+        width: 100%;
+    }
+    
+    .main-headline {
+        font-size: 2.5rem;
+    }
+    
+    .trust-indicators {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .security-indicators {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .legal-section {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .contact-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 0.5rem;
+    }
+    
+    .main-headline {
+        font-size: 2rem;
+    }
+    
+    .subheadline {
+        font-size: 1.125rem;
+    }
+    
+    .card {
+        padding: 1rem;
+    }
+    
+    .pricing-card {
+        padding: 1.5rem;
+    }
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in-up {
+    animation: fadeInUp 0.8s ease-out;
+}
+
+/* Smooth transitions */
+* {
+    transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+}
